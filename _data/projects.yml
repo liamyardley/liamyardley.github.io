@@ -56,7 +56,7 @@
   tags: [Mathematics, Probability, Interactive]
 
 - title: Anatomy of AI
-  status: Live
+  status: Live, In development
   blurb: >-
     Interactive tool to that maps the main branches of AI (machine learning, 
     deep learning, natural language processing, computer vision, generative 
@@ -66,6 +66,18 @@
   code: https://github.com/liamyardley/Anatomy-of-AI
   image: ""
   tags: [AI, Interactive]
+
+- title: BrewLab
+  status: Live
+  blurb: >-
+    BrewLab is a coffee tracker app to help amateur barista's (like myself) track
+    and improve their coffee making. From helping dial in brew methods, to
+    tracking different beans. Still in development, with plenty of features planned.
+  link: https://liamyardley.github.io/Brew-Lab/
+  link_text: Open the site
+  code: https://github.com/liamyardley/Brew-Lab/
+  image: ""
+  tags: [Early Development, Baby, Milestone Tracker]
 
 - title: Little Milestones
   status: Live
